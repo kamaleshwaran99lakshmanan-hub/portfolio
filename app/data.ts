@@ -2,7 +2,7 @@
 export const profile = {
   name: "Kamaleshwaran L",
   role: "Software Engineer · Backend & Microservices",
-  email: "kamalesh23lk@gmail.com",
+  email: "kamaleshwaran99lakshmanan@gmail.com",
   summary:
     "I build REST APIs and MQTT-driven microservices. I have contributed to MES, QMS and WMS platforms, and I am currently pursuing an M.Tech in Computer Science (Cloud Computing).",
 };
