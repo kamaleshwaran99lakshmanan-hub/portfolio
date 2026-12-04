@@ -7,6 +7,8 @@ export const profile = {
     "I build REST APIs and MQTT-driven microservices. I have contributed to MES, QMS and WMS platforms, and I am currently pursuing an M.Tech in Computer Science (Cloud Computing).",
 };
 
+export const roles = ["Software Engineer", "Backend & Microservices", "NestJS · TypeScript · PostgreSQL"];
+
 export const skills = [
   { group: "Languages", items: ["JavaScript", "TypeScript"] },
   { group: "Backend", items: ["Node.js", "NestJS", "REST APIs", "MQTT", "Microservices"] },
@@ -30,6 +32,13 @@ export const experience = {
 export const project = {
   name: "Synapse",
   tag: "Layoff Risk Intelligence Platform · Full-stack",
+  // The first link is also where the project name goes.
+  links: [
+    { label: "Live demo", url: "https://synapse-frontend-t44c.onrender.com/" },
+    { label: "Frontend code", url: "https://github.com/kamaleshwaran99lakshmanan-hub/synapse-frontend" },
+    { label: "Backend code", url: "https://github.com/kamaleshwaran99lakshmanan-hub/synapse-backend" },
+    { label: "ML engine code", url: "https://github.com/kamaleshwaran99lakshmanan-hub/synapse-ml" },
+  ],
   points: [
     "Estimates a US public company's 6-month restructuring or layoff risk from SEC filings and market data.",
     "React and TypeScript frontend with ticker search, risk charts, top drivers, rankings and comparisons.",

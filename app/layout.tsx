@@ -9,7 +9,11 @@ export const viewport: Viewport = { themeColor: "#070b14" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        {/* Applies the saved theme before the first paint, to avoid a dark flash. */}
+        <script dangerouslySetInnerHTML={{ __html: `try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}` }} />
+      </head>
       <body>{children}</body>
     </html>
   );

@@ -1,6 +1,8 @@
 import Background from "../components/Background";
+import ThemeToggle from "../components/ThemeToggle";
+import Typing from "../components/Typing";
 import ScrollEffects from "../components/ScrollEffects";
-import { profile, skills, experience, project, education, learning } from "./data";
+import { profile, roles, skills, experience, project, education, learning } from "./data";
 
 export default function Home() {
   return (
@@ -14,12 +16,13 @@ export default function Home() {
           <a href="#experience">Experience</a>
           <a href="#project">Project</a>
           <a href="#contact">Contact</a>
+          <ThemeToggle />
         </div>
       </nav>
 
       <main id="top">
         <section className="hero">
-          <p className="eyebrow reveal">{profile.role}</p>
+          <p className="eyebrow reveal"><Typing words={roles} /></p>
           <h1 className="reveal">{profile.name}</h1>
           <p className="lead reveal">{profile.summary}</p>
           <a className="button reveal" href="#contact">Get in touch</a>
@@ -49,9 +52,14 @@ export default function Home() {
         <section id="project">
           <h2 className="reveal">Project</h2>
           <article className="card reveal">
-            <h3>{project.name}</h3>
+            <h3>
+              <a className="project-link" href={project.links[0].url} target="_blank" rel="noreferrer">{project.name} ↗</a>
+            </h3>
             <p className="muted">{project.tag}</p>
             <ul>{project.points.map((p) => <li key={p}>{p}</li>)}</ul>
+            <div className="links">
+              {project.links.map((l) => <a key={l.url} className="button" href={l.url} target="_blank" rel="noreferrer">{l.label}</a>)}
+            </div>
           </article>
         </section>
 
