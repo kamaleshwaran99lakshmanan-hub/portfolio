@@ -49,3 +49,32 @@ h3 { font-size: 1.1rem; margin-bottom: 8px; }
 .links .button { padding: 8px 16px; font-size: 14px; }
 @media (min-width: 600px) { .eyebrow { min-height: 1.7em; } }
 @media (prefers-reduced-motion: reduce) { .typing::after { content: none; } }
+
+/* Touch screens: larger tap areas */
+nav a, .theme { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; }
+nav { padding-top: 8px; padding-bottom: 8px; }
+.theme { min-width: 32px; }
+.links .button { display: inline-flex; align-items: center; min-height: 44px; }
+h1 { overflow-wrap: anywhere; }
+
+/* Phones */
+@media (max-width: 600px) {
+  h1 { font-size: clamp(1.8rem, 10.5vw, 3.5rem); }
+  nav { flex-wrap: nowrap; padding-left: 14px; padding-right: 14px; }
+  nav div { gap: 12px; font-size: 13px; }
+  main { padding: 0 16px; }
+  section { padding: 72px 0 24px; }
+  .hero { padding-top: 88px; }
+  .lead { font-size: 1rem; }
+  .card { padding: 18px; }
+  .grid { grid-template-columns: 1fr; }
+}
+/* Very narrow phones: drop the initials so the links fit on one row */
+@media (max-width: 360px) {
+  nav > a { display: none; }
+  nav div { width: 100%; justify-content: space-between; gap: 6px; }
+}
+/* Respect notches in landscape */
+@supports (padding: max(0px)) {
+  main { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+}

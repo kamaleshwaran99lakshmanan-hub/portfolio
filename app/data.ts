@@ -49,7 +49,7 @@ export const project = {
 
 export const education = [
   { title: "M.Tech, Computer Science (Cloud Computing)", place: "SRM Institute of Science and Technology", dates: "Jul 2026 – Present · Expected 2028" },
-  { title: "B.E., Electronics and Communication Engineering", place: "Sri Eshwar College of Engineering", dates: "Mar 2020 – Mar 2024 · CGPA 7.0" },
+  { title: "B.E., Electronics and Communication Engineering", place: "Sri Eshwar College of Engineering", dates: "Mar 2020 – Mar 2024 · CGPA 7.84" },
 ];
 
 export const learning = [

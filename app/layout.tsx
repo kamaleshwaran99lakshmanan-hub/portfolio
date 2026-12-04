@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Kamaleshwaran L — Backend & Microservices Engineer",
   description: "Portfolio of Kamaleshwaran L, a backend-focused software engineer working with NestJS, TypeScript and PostgreSQL.",
 };
-export const viewport: Viewport = { themeColor: "#070b14" };
+export const viewport: Viewport = { themeColor: "#070b14", viewportFit: "cover" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
